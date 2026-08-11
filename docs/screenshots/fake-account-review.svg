@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Cancellation Fee Calculator synthetic account review screenshot</title>
+  <desc id="desc">A mock screenshot using fake merchant data showing account list, editable fee fields, analysis workflow controls, and net due.</desc>
+  <rect width="1280" height="760" fill="#f4f7fb"/>
+  <rect x="0" y="0" width="360" height="760" fill="#edf2f7"/>
+  <text x="28" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#172033">Accounts</text>
+  <text x="28" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#65748b">Billing Status</text>
+  <rect x="128" y="66" width="152" height="30" rx="5" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="144" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">All</text>
+  <rect x="24" y="118" width="312" height="52" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="40" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#172033">North Star Cafe</text>
+  <text x="40" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#65748b">MID 000000001 • In Progress</text>
+  <text x="254" y="151" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#172033">$1,345.00</text>
+  <rect x="24" y="178" width="312" height="52" fill="#fef3c7" stroke="#facc15"/>
+  <text x="40" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#713f12">Summit Repair Co.</text>
+  <text x="40" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#713f12">MID 000000002 • Partial Payment</text>
+  <text x="258" y="211" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#713f12">$820.00</text>
+  <rect x="24" y="238" width="312" height="52" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="40" y="261" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#7f1d1d">Brightline Books</text>
+  <text x="40" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7f1d1d">MID 000000003 • Rejected</text>
+  <text x="258" y="271" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#7f1d1d">$610.00</text>
+  <rect x="24" y="298" width="312" height="52" fill="#dcfce7" stroke="#86efac"/>
+  <text x="40" y="321" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#14532d">Harbor Fitness</text>
+  <text x="40" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#14532d">MID 000000004 • Paid In Full</text>
+  <text x="266" y="331" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#14532d">$0.00</text>
+  <rect x="386" y="24" width="870" height="52" rx="7" fill="#ffffff" stroke="#d8e1ec"/>
+  <rect x="406" y="36" width="160" height="28" rx="5" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="424" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">Open Account Folder</text>
+  <rect x="578" y="36" width="160" height="28" rx="5" fill="#2563eb"/>
+  <text x="602" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Analyze with OpenAI</text>
+  <rect x="1132" y="36" width="88" height="28" rx="5" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="1152" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">Settings</text>
+  <rect x="386" y="96" width="870" height="142" rx="6" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="408" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#172033">Account Details</text>
+  <text x="408" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#65748b">MRF Signed Date</text>
+  <rect x="408" y="166" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="422" y="187" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">04/15/2026</text>
+  <text x="610" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#65748b">Cancellation Date</text>
+  <rect x="610" y="166" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="624" y="187" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">09/01/2026</text>
+  <text x="812" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#65748b">Contract Months</text>
+  <rect x="812" y="166" width="160" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="826" y="187" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">36</text>
+  <text x="994" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#65748b">Billing Status</text>
+  <rect x="994" y="166" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="1008" y="187" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">In Progress</text>
+  <rect x="386" y="258" width="870" height="224" rx="6" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="408" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#172033">Editable Cancellation Fees</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#65748b">
+    <text x="408" y="322">Early Termination Fee</text>
+    <text x="610" y="322">Applicable Fees</text>
+    <text x="812" y="322">Equipment Billing</text>
+    <text x="408" y="392">Annual Fee 1</text>
+    <text x="610" y="392">Annual Fee 2</text>
+    <text x="812" y="392">Accelerated Fees</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">
+    <rect x="408" y="330" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/><text x="422" y="351">$425.00</text>
+    <rect x="610" y="330" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/><text x="624" y="351">$615.00</text>
+    <rect x="812" y="330" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/><text x="826" y="351">$0.00</text>
+    <rect x="408" y="400" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/><text x="422" y="421">$0.00</text>
+    <rect x="610" y="400" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/><text x="624" y="421">$0.00</text>
+    <rect x="812" y="400" width="180" height="32" rx="4" fill="#ffffff" stroke="#d8e1ec"/><text x="826" y="421">$305.00</text>
+  </g>
+  <text x="1032" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#65748b">Net Due</text>
+  <text x="1032" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1d4ed8">$1,345.00</text>
+  <rect x="386" y="502" width="870" height="168" rx="6" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="408" y="532" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#172033">Review Aids</text>
+  <rect x="408" y="554" width="150" height="34" rx="5" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="432" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">Analysis Notes</text>
+  <rect x="574" y="554" width="120" height="34" rx="5" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="602" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">Documents</text>
+  <rect x="710" y="554" width="150" height="34" rx="5" fill="#ffffff" stroke="#d8e1ec"/>
+  <text x="734" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#172033">Billing Attempts</text>
+  <text x="408" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65748b">Synthetic screenshot. All merchant names, IDs, and amounts shown here are fake demo data.</text>
+</svg>
